@@ -5,21 +5,21 @@
 class McapEncrypt < Formula
   desc "Chunk-level encryption for MCAP robotics data files"
   homepage "https://github.com/remete618/mcap-encrypt"
-  version "0.9.0"
+  version "0.10.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/remete618/mcap-encrypt/releases/download/v0.9.0/mcap-encrypt_0.9.0_darwin_amd64.tar.gz"
-      sha256 "31565a3f7a442e9172002951ebad7a6c0251e2d397f76ce765d3b701673a1182"
+      url "https://github.com/remete618/mcap-encrypt/releases/download/v0.10.1/mcap-encrypt_0.10.1_darwin_amd64.tar.gz"
+      sha256 "ed278f1dee479f5fc26aef0f239e3b266c72213bd28dfd0f7e98fb62216a9985"
 
       define_method(:install) do
         bin.install "mcap-encrypt"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/remete618/mcap-encrypt/releases/download/v0.9.0/mcap-encrypt_0.9.0_darwin_arm64.tar.gz"
-      sha256 "a13b4b20f58ac80806871338a30ae4675817276e0c64cfce226548523c3302cd"
+      url "https://github.com/remete618/mcap-encrypt/releases/download/v0.10.1/mcap-encrypt_0.10.1_darwin_arm64.tar.gz"
+      sha256 "2123572f4daa4b08241753515db19e04abbdb15274ad7cdfbafe11815fd806e0"
 
       define_method(:install) do
         bin.install "mcap-encrypt"
@@ -29,15 +29,15 @@ class McapEncrypt < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/remete618/mcap-encrypt/releases/download/v0.9.0/mcap-encrypt_0.9.0_linux_amd64.tar.gz"
-      sha256 "6ca8a2ccac0b020d369f3d0dfd1922845705e55ce6709722ba824734d6af09b3"
+      url "https://github.com/remete618/mcap-encrypt/releases/download/v0.10.1/mcap-encrypt_0.10.1_linux_amd64.tar.gz"
+      sha256 "881d9be9534c98259f76714c9c14e60b76a7df351a389c21a83f5fbe8de4ef8d"
       define_method(:install) do
         bin.install "mcap-encrypt"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/remete618/mcap-encrypt/releases/download/v0.9.0/mcap-encrypt_0.9.0_linux_arm64.tar.gz"
-      sha256 "75d9709a6288ce6990da4c27fec9beaa68d6173eecbd5a1a8c8db0ad2c428fed"
+      url "https://github.com/remete618/mcap-encrypt/releases/download/v0.10.1/mcap-encrypt_0.10.1_linux_arm64.tar.gz"
+      sha256 "1ee067e15cad96a3ebfcabb4c007d27d8c97b2df40fabe4112216952173649c4"
       define_method(:install) do
         bin.install "mcap-encrypt"
       end
