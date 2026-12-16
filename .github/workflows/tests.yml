@@ -28,6 +28,11 @@ jobs:
       - name: Set up Homebrew
         uses: Homebrew/actions/setup-homebrew@8eb7f2efa6ab636da09aef605b497fd5b8a7587d # master
 
+      - name: Trust this tap
+        # Homebrew 6+ refuses to load formulae from a tap that is not trusted.
+        # CI tests this repo's own formula, so trust the tap explicitly.
+        run: brew trust remete618/mcap-encrypt
+
       - name: brew style
         run: brew style ./Formula/mcap-encrypt.rb
 
